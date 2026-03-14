@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous Growth Agent - Campaign Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .campaign-id {
+            background: rgba(255,255,255,0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+        
+        .dashboard {
+            padding: 30px;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .metric-card {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .metric-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .metric-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .breakdown-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .breakdown-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
+        .breakdown-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .breakdown-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .breakdown-value {
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .files-list {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        
+        .file-item {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .actions-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .action-item {
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            background: #e8f4f8;
+            border-left: 4px solid #3498db;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .status-indicator {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+        
+        .status-complete {
+            background: #27ae60;
+            color: white;
+        }
+        
+        .status-pending {
+            background: #f39c12;
+            color: white;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 30px;
+        }
+        
+        .refresh-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Autonomous Growth Agent</h1>
+            <div class="subtitle">Web Design + Direct Mail Outreach Campaign</div>
+            <div class="campaign-id">Campaign ID: campaign_20260314_174945</div>
+        </header>
+        
+        <div class="dashboard">
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number">100</div>
+                    <div class="metric-label">Businesses Found</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">100</div>
+                    <div class="metric-label">Qualified Leads</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">10</div>
+                    <div class="metric-label">Websites Generated</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">10</div>
+                    <div class="metric-label">Postcards Prepared</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Campaign Breakdown</h2>
+                <div class="breakdown-grid">
+                    <div class="breakdown-card">
+                        <div class="breakdown-title">By Category</div>
+                        <div class="breakdown-item"><span>landscapers</span> <span class="breakdown-value">32</span></div><div class="breakdown-item"><span>cleaners</span> <span class="breakdown-value">28</span></div><div class="breakdown-item"><span>electricians</span> <span class="breakdown-value">24</span></div><div class="breakdown-item"><span>plumbers</span> <span class="breakdown-value">16</span></div>
+                    </div>
+                    
+                    <div class="breakdown-card">
+                        <div class="breakdown-title">Campaign Status</div>
+                        <div class="breakdown-item">
+                            <span>Lead Discovery</span>
+                            <span class="breakdown-value">✓</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Website Generation</span>
+                            <span class="breakdown-value">✓</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Postcard Creation</span>
+                            <span class="breakdown-value">✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Generated Files</h2>
+                <div class="files-list">
+                    <div class="file-item">leads/qualified_leads.csv</div><div class="file-item">leads/lead_scoring.json</div><div class="file-item">reports/batch_summary.csv</div><div class="file-item">reports/website_generation_summary.json</div><div class="file-item">reports/postcard_generation_summary.json</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Next Actions</h2>
+                <ul class="actions-list">
+                    <li class="action-item">Prepare mailing data</li><li class="action-item">Schedule direct mail campaign</li><li class="action-item">Set up response tracking</li><li class="action-item">Monitor QR code scans</li><li class="action-item">Follow up with interested businesses</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Projected ROI</h2>
+                <div class="breakdown-grid">
+                    <div class="breakdown-card">
+                        <div class="breakdown-title">Estimated Responses</div>
+                        <div style="font-size: 2rem; font-weight: bold; text-align: center; color: #27ae60;">0</div>
+                    </div>
+                    <div class="breakdown-card">
+                        <div class="breakdown-title">Estimated Conversions</div>
+                        <div style="font-size: 2rem; font-weight: bold; text-align: center; color: #27ae60;">0</div>
+                    </div>
+                    <div class="breakdown-card">
+                        <div class="breakdown-title">Projected Revenue</div>
+                        <div style="font-size: 2rem; font-weight: bold; text-align: center; color: #27ae60;">$112</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div>Autonomous Growth Agent Campaign Dashboard</div>
+            <div class="refresh-note">Generated at 2026-03-14 17:49:45</div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "tracking_system": {
+    "campaign_id": "campaign_20260314_174945",
+    "created_at": "2026-03-14T17:58:00.000Z",
+    "description": "QR Code and Website Interaction Tracking System"
+  },
+  "tracked_events": {
+    "qr_code_scans": {
+      "schema": {
+        "scan_id": "unique identifier for scan",
+        "tracking_code": "business-specific tracking code",
+        "timestamp": "when scan occurred",
+        "ip_address": "scanning device IP",
+        "user_agent": "device/browser information",
+        "redirect_url": "where QR points to",
+        "session_id": "unique visitor session"
+      },
+      "storage": "tracking/qr_scans.json",
+      "retention_days": 90
+    },
+    "website_visits": {
+      "schema": {
+        "visit_id": "unique visit identifier",
+        "business_id": "which business website visited",
+        "timestamp": "visit time",
+        "session_duration": "time spent on site",
+        "pages_viewed": "which pages viewed",
+        "referrer": "where visitor came from",
+        "conversion_intent": "did they express interest?"
+      },
+      "storage": "tracking/website_visits.json",
+      "retention_days": 180
+    },
+    "response_tracking": {
+      "schema": {
+        "response_id": "unique response identifier",
+        "business_id": "which business responded",
+        "response_type": "call, email, form, etc.",
+        "timestamp": "when response received",
+        "response_details": "what was said/asked",
+        "follow_up_needed": "whether follow-up required",
+        "converted": "whether became customer"
+      },
+      "storage": "responses/response_log.json",
+      "retention_days": 365
+    }
+  },
+  "monitoring_setup": {
+    "qr_redirect_service": {
+      "purpose": "Track QR code scans and redirect to business preview",
+      "implementation": "Each QR code points to unique tracking URL that logs scan and redirects to business website preview",
+      "tracking_url_pattern": "https://track.yourdomain.com/q/{tracking_code}",
+      "redirect_pattern": "https://preview.yourdomain.com/{business_id}"
+    },
+    "landing_pages": {
+      "preview_landing": {
+        "purpose": "Business-specific preview page showing their custom website",
+        "location": "websites/{business_id}/index.html",
+        "personalization": "Shows business name and details prominently",
+        "call_to_action": "Contact us to claim and customize this site"
+      },
+      "response_forms": {
+        "purpose": "Capture business interest and contact info",
+        "fields": ["business_name", "contact_name", "phone", "email", "interest_level", "timeline"],
+        "storage": "responses/contact_requests.json"
+      }
+    }
+  },
+  "automated_workflows": {
+    "immediate_response": {
+      "trigger": "QR code scanned or website visited",
+      "action": "Log event in tracking system",
+      "notification": "Alert team if high-value lead"
+    },
+    "follow_up_workflow": {
+      "trigger": "Contact form submitted or call requested",
+      "action": "Add to follow-up queue",
+      "timeline": "Contact within 24 hours"
+    },
+    "conversion_tracking": {
+      "trigger": "Business signs up for service",
+      "action": "Mark lead as converted",
+      "metrics": "Record conversion value and ROI"
+    }
+  },
+  "reporting_dashboard": {
+    "scan_rates": "Track how many QR codes are scanned",
+    "visit_duration": "Monitor engagement with preview sites", 
+    "response_rates": "Measure conversion from scan to inquiry",
+    "conversion_rates": "Track from inquiry to paying customer",
+    "roi_calculation": "Compare campaign cost to revenue generated"
+  },
+  "initial_tracking_codes": [
+    "TRK_LLP_070_2026",
+    "TRK_ME_041_2026", 
+    "TRK_HFS_035_2026",
+    "TRK_FSC_064_2026",
+    "TRK_QFE_078_2026",
+    "TRK_GTL_029_2026",
+    "TRK_SEC_045_2026", 
+    "TRK_THC_087_2026",
+    "TRK_PPP_056_2026",
+    "TRK_NT_089_2026"
+  ]
+}

@@ -1,0 +1,2 @@
+batch_id,generated_at,total_found,total_qualified,avg_qualification_score,top_categories,top_states
+batch_20260314_174945,2026-03-14T17:49:45.483299,100,100,81.82,"{'landscapers': 32, 'cleaners': 28, 'electricians': 24, 'plumbers': 16}","{'MA': 9, 'WI': 8, 'IL': 7, 'NC': 7, 'TX': 6}"

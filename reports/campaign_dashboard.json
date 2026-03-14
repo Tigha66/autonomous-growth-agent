@@ -1,0 +1,45 @@
+{
+  "campaign_id": "campaign_20260314_174945",
+  "started_at": "2026-03-14T17:49:45.561635",
+  "modules_executed": [
+    "lead_discovery",
+    "website_generation",
+    "postcard_generation"
+  ],
+  "metrics": {
+    "total_found": 100,
+    "total_qualified": 100,
+    "websites_generated": 10,
+    "postcards_prepared": 10,
+    "mailing_records": 0,
+    "estimated_cost": 0,
+    "roi_projection": 6,
+    "estimated_responses": 0,
+    "estimated_conversions": 0,
+    "estimated_revenue": 112
+  },
+  "breakdown": {
+    "by_category": {
+      "landscapers": 32,
+      "cleaners": 28,
+      "electricians": 24,
+      "plumbers": 16
+    },
+    "by_location": {},
+    "by_score": {}
+  },
+  "files_created": [
+    "leads/qualified_leads.csv",
+    "leads/lead_scoring.json",
+    "reports/batch_summary.csv",
+    "reports/website_generation_summary.json",
+    "reports/postcard_generation_summary.json"
+  ],
+  "next_actions": [
+    "Prepare mailing data",
+    "Schedule direct mail campaign",
+    "Set up response tracking",
+    "Monitor QR code scans",
+    "Follow up with interested businesses"
+  ]
+}

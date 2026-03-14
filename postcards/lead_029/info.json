@@ -1,0 +1,14 @@
+{
+  "business_id": "lead_029",
+  "business_name": "Turf Experts",
+  "category": "landscapers",
+  "postcard_files": {
+    "front_html": "postcards/lead_029/front.html",
+    "back_html": "postcards/lead_029/back.html",
+    "preview_html": "postcards/lead_029/preview.html"
+  },
+  "generated_at": "2026-03-14T17:49:45.554539",
+  "website_preview_url": "websites/lead_029/index.html",
+  "tracking_id": "pc_lead_029",
+  "mail_ready": true
+}

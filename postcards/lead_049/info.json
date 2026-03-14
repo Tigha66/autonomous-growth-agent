@@ -1,0 +1,14 @@
+{
+  "business_id": "lead_049",
+  "business_name": "Crystal Clean",
+  "category": "cleaners",
+  "postcard_files": {
+    "front_html": "postcards/lead_049/front.html",
+    "back_html": "postcards/lead_049/back.html",
+    "preview_html": "postcards/lead_049/preview.html"
+  },
+  "generated_at": "2026-03-14T17:49:45.551195",
+  "website_preview_url": "websites/lead_049/index.html",
+  "tracking_id": "pc_lead_049",
+  "mail_ready": true
+}

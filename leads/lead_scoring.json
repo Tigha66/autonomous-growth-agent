@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-03-14T17:49:45.483080",
+  "total_found": 100,
+  "config_used": {
+    "config": {
+      "target_categories": [
+        "plumbers",
+        "electricians",
+        "landscapers",
+        "cleaners",
+        "roofers",
+        "auto shops",
+        "salons",
+        "tutors",
+        "pet groomers",
+        "restaurants",
+        "contractors",
+        "dentists",
+        "chiropractors"
+      ],
+      "target_states": [
+        "CA",
+        "TX",
+        "FL",
+        "NY",
+        "PA",
+        "IL",
+        "OH",
+        "GA",
+        "NC",
+        "MI",
+        "NJ",
+        "VA",
+        "WA",
+        "AZ",
+        "MA",
+        "TN",
+        "IN",
+        "MD",
+        "WI",
+        "CO"
+      ],
+      "verification_threshold": 85,
+      "min_review_count": 5,
+      "exclude_chains": true,
+      "avoid_duplicates": true
+    },
+    "scoring_weights": {
+      "no_website_confidence": 30,
+      "benefit_likelihood": 25,
+      "data_quality": 20,
+      "local_business_fit": 15,
+      "mail_suitability": 10
+    },
+    "data_fields": [
+      "business_name",
+      "category",
+      "address",
+      "phone",
+      "city",
+      "state",
+      "google_maps_url",
+      "review_count",
+      "rating",
+      "hours",
+      "photos_available",
+      "services_mentioned",
+      "confidence_no_website",
+      "qualification_score"
+    ],
+    "filters": {
+      "min_qualification_score": 70,
+      "exclude_keywords": [
+        "chain",
+        "franchise",
+        "headquarters",
+        "corporate",
+        "online only",
+        "e-commerce",
+        "digital"
+      ],
+      "valid_address_types": [
+        "establishment",
+        "point_of_interest",
+        "store",
+        "service",
+        "professional"
+      ]
+    },
+    "output_formats": {
+      "leads_csv": "leads/qualified_leads.csv",
+      "scoring_json": "leads/lead_scoring.json",
+      "batch_stats": "reports/batch_summary.csv",
+      "campaign_dashboard": "reports/campaign_dashboard.json"
+    }
+  }
+}

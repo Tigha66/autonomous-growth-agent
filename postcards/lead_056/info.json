@@ -1,0 +1,14 @@
+{
+  "business_id": "lead_056",
+  "business_name": "Green Scene",
+  "category": "landscapers",
+  "postcard_files": {
+    "front_html": "postcards/lead_056/front.html",
+    "back_html": "postcards/lead_056/back.html",
+    "preview_html": "postcards/lead_056/preview.html"
+  },
+  "generated_at": "2026-03-14T17:49:45.549337",
+  "website_preview_url": "websites/lead_056/index.html",
+  "tracking_id": "pc_lead_056",
+  "mail_ready": true
+}

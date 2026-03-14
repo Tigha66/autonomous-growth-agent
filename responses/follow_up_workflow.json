@@ -1,0 +1,161 @@
+{
+  "follow_up_system": {
+    "campaign_id": "campaign_20260314_174945",
+    "created_at": "2026-03-14T17:58:00.000Z",
+    "description": "Automated Follow-up System for Campaign Responses"
+  },
+  "workflow_stages": [
+    {
+      "stage": 1,
+      "name": "Initial Response",
+      "trigger": "QR code scan or website visit",
+      "actions": [
+        "Log interaction in tracking system",
+        "Record visitor behavior",
+        "Assess engagement level",
+        "Flag high-interest visitors"
+      ],
+      "timeline": "Immediate",
+      "responsibility": "Tracking system"
+    },
+    {
+      "stage": 2,
+      "name": "Interest Expression", 
+      "trigger": "Contact form submission or call request",
+      "actions": [
+        "Capture contact information",
+        "Send confirmation message",
+        "Add to follow-up queue",
+        "Assign priority level"
+      ],
+      "timeline": "Immediate",
+      "responsibility": "Response handler"
+    },
+    {
+      "stage": 3,
+      "name": "Outreach Attempt",
+      "trigger": "Added to follow-up queue",
+      "actions": [
+        "Contact within 24 hours",
+        "Present custom website preview",
+        "Discuss next steps",
+        "Schedule consultation if interested"
+      ],
+      "timeline": "Within 24 hours",
+      "responsibility": "Sales team"
+    },
+    {
+      "stage": 4,
+      "name": "Consultation",
+      "trigger": "Scheduled consultation",
+      "actions": [
+        "Present website options",
+        "Discuss requirements",
+        "Provide quote",
+        "Follow up on quote"
+      ],
+      "timeline": "Within 3-5 days",
+      "responsibility": "Sales team"
+    },
+    {
+      "stage": 5,
+      "name": "Conversion",
+      "trigger": "Contract signed",
+      "actions": [
+        "Begin website development",
+        "Maintain relationship",
+        "Request testimonials",
+        "Upsell additional services"
+      ],
+      "timeline": "Upon contract signing",
+      "responsibility": "Project team"
+    }
+  ],
+  "prioritization_rules": {
+    "high_priority": {
+      "criteria": [
+        "Multiple page views on preview site",
+        "Form submission with high interest",
+        "Direct phone number request",
+        "Multiple visits to preview site"
+      ],
+      "response_time": "Within 2 hours"
+    },
+    "medium_priority": {
+      "criteria": [
+        "Single site visit with form submission",
+        "Standard contact request",
+        "Positive engagement indicators"
+      ],
+      "response_time": "Within 24 hours"
+    },
+    "low_priority": {
+      "criteria": [
+        "Single quick visit",
+        "No contact information provided",
+        "Low engagement indicators"
+      ],
+      "response_time": "Within 3 days"
+    }
+  },
+  "response_templates": {
+    "email_follow_up": {
+      "subject": "Your Custom Website Preview - {business_name}",
+      "body": "Dear {contact_name},\n\nThank you for viewing your custom website preview! We hope you liked what you saw.\n\nAs a local {category} business in {city}, {state}, we thought you'd benefit from having a strong online presence.\n\nYour custom preview shows just how your business could look online. If you're interested in claiming and customizing this site, we'd love to discuss options.\n\nBest regards,\nThe Web Design Team"
+    },
+    "phone_script": {
+      "opening": "Hi, this is {name} from the Web Design Team. I saw you recently looked at the custom website preview we created for {business_name}. How did you like what you saw?",
+      "discovery": "What aspects of the site were most appealing to you? Are you currently looking to improve your online presence?",
+      "close": "Would you be interested in a brief consultation to discuss how we could develop this site further for your business?"
+    },
+    "sms_follow_up": {
+      "message": "Hi {contact_name}! Thanks for viewing your custom website preview. Want to claim this site for {business_name}? Call us at {phone} to discuss."
+    }
+  },
+  "tracking_metrics": {
+    "awareness_metrics": [
+      "Total QR codes scanned",
+      "Unique visitors to preview sites",
+      "Page views per visit",
+      "Average session duration"
+    ],
+    "engagement_metrics": [
+      "Contact form submissions",
+      "Phone number clicks",
+      "Email inquiries",
+      "Social shares"
+    ],
+    "conversion_metrics": [
+      "Initial consultations scheduled",
+      "Quotes provided",
+      "Contracts signed",
+      "Revenue generated"
+    ],
+    "roi_metrics": [
+      "Cost per lead acquired",
+      "Cost per conversion",
+      "Return on campaign investment",
+      "Customer lifetime value"
+    ]
+  },
+  "integration_points": {
+    "crm_integration": "Sync contacts and interactions with CRM system",
+    "email_marketing": "Add interested prospects to email nurturing sequence",
+    "analytics": "Track all events in Google Analytics",
+    "reporting": "Generate regular reports on campaign performance"
+  },
+  "escalation_procedures": {
+    "no_response": {
+      "timeline": "After 3 days",
+      "action": "Second contact attempt with different approach"
+    },
+    "interested_but_not_now": {
+      "timeline": "Immediate",
+      "action": "Add to nurture campaign for future follow-up"
+    },
+    "not_interested": {
+    "timeline": "Immediate",
+      "action": "Document reason and mark as cold lead"
+    }
+  }
+}

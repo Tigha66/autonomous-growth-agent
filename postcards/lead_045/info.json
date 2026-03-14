@@ -1,0 +1,14 @@
+{
+  "business_id": "lead_045",
+  "business_name": "Clean Sweep Pros",
+  "category": "cleaners",
+  "postcard_files": {
+    "front_html": "postcards/lead_045/front.html",
+    "back_html": "postcards/lead_045/back.html",
+    "preview_html": "postcards/lead_045/preview.html"
+  },
+  "generated_at": "2026-03-14T17:49:45.550248",
+  "website_preview_url": "websites/lead_045/index.html",
+  "tracking_id": "pc_lead_045",
+  "mail_ready": true
+}
